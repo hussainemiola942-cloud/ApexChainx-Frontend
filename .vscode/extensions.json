@@ -1,12 +1,7 @@
 {
-  "recommendations": [
-    "esbenp.prettier-vscode",
-    "dbaeumer.vscode-eslint",
-    "bradlc.vscode-tailwindcss",
-    "ms-vscode.vscode-typescript-next",
-    "dsznajder.es7-react-js-snippets",
-    "christian-kohler.path-intellisense",
-    "formulahendry.auto-rename-tag",
-    "streetsidesoftware.code-spell-checker"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
