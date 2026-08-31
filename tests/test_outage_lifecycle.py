@@ -19,6 +19,8 @@ def client():
     """Return a synchronous httpx test client."""
     from main import app  # adjust import to your app entrypoint
 
+import utils.transport
+import utils.session
     with httpx.Client(app=app, base_url=BASE_URL) as c:
         yield c
 
